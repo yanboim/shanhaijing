@@ -13,7 +13,7 @@
 ![Web Audio](https://img.shields.io/badge/Audio-Web%20Audio%20五声合成-151e2c?style=flat-square)
 ![Zero Build](https://img.shields.io/badge/Build-Zero%20Dependency-45b39d?style=flat-square)
 
-[核心亮点](#核心亮点) · [十二互动长轴](#十二互动长轴) · [四十八尊全卷典藏](#四十八尊全卷典藏) · [交互与快捷键](#交互与快捷键) · [快速开始与部署](#快速开始与部署) · [技术实现](#技术实现)
+[在线体验](https://yanboim.github.io/shanhaijing/) · [核心亮点](#核心亮点) · [十二互动长轴](#十二互动长轴) · [四十八尊全卷典藏](#四十八尊全卷典藏) · [交互与快捷键](#交互与快捷键) · [快速开始与部署](#快速开始与部署) · [技术实现](#技术实现)
 
 </div>
 
